@@ -1,0 +1,182 @@
+# ============================================================
+# STM32CubeIDE + STM32CubeMX + GCC + ST-LINK
+# ============================================================
+
+# ------------------------------------------------------------
+# STM32CubeIDE / Eclipse - arquivos de configuração temporários
+# ------------------------------------------------------------
+
+.settings/
+.metadata/
+*.launch
+
+# Eclipse local history / caches
+.recommenders/
+RemoteSystemsTempFiles/
+
+# ------------------------------------------------------------
+# Build artifacts
+# ------------------------------------------------------------
+
+Debug/
+Release/
+
+# Outros diretórios de build comuns
+build/
+Build/
+out/
+bin/
+obj/
+
+# ------------------------------------------------------------
+# GCC / ARM GCC generated files
+# ------------------------------------------------------------
+
+# Object files
+*.o
+*.obj
+
+# Dependency files
+*.d
+
+# Preprocessed files
+*.i
+
+# Assembly listings
+*.s
+*.S
+!Core/Src/*.s
+!Core/Src/*.S
+
+# Executables / linker outputs
+*.elf
+*.axf
+
+# Linker map files
+*.map
+
+# ------------------------------------------------------------
+# Firmware binaries
+# ------------------------------------------------------------
+
+# Normalmente gerados durante o build.
+# Se você quiser versionar releases, remova estas linhas.
+*.bin
+*.hex
+*.out
+
+# ------------------------------------------------------------
+# GCC / linker intermediate files
+# ------------------------------------------------------------
+
+*.su
+*.cyclo
+*.gcno
+*.gcda
+*.gcov
+
+# ------------------------------------------------------------
+# STM32CubeMX temporary / backup files
+# ------------------------------------------------------------
+
+*.bak
+*.tmp
+*.backup
+
+# Arquivos de recuperação
+*~
+
+# ------------------------------------------------------------
+# STM32CubeIDE / Eclipse logs
+# ------------------------------------------------------------
+
+*.log
+
+# ------------------------------------------------------------
+# Debug / ST-LINK temporary files
+# ------------------------------------------------------------
+
+*.trace
+*.tlog
+
+# ------------------------------------------------------------
+# OpenOCD / GDB
+# ------------------------------------------------------------
+
+.gdb_history
+.gdbinit
+
+# ------------------------------------------------------------
+# CMake / Ninja (caso utilizado futuramente)
+# ------------------------------------------------------------
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+.ninja_deps
+.ninja_log
+build.ninja
+
+# ------------------------------------------------------------
+# VS Code (caso utilize junto com o projeto)
+# ------------------------------------------------------------
+
+.vscode/
+
+# ------------------------------------------------------------
+# Windows
+# ------------------------------------------------------------
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+
+# Windows crash dumps
+*.dmp
+
+# ------------------------------------------------------------
+# macOS
+# ------------------------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ------------------------------------------------------------
+# Linux
+# ------------------------------------------------------------
+
+.directory
+
+# ------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------
+
+*.swp
+*.swo
+*.orig
+*.rej
+*.tmp
+*.temp
+
+# ------------------------------------------------------------
+# Coverage / profiling
+# ------------------------------------------------------------
+
+coverage/
+*.gcov
+*.prof
+*.profraw
+
+# ------------------------------------------------------------
+# Optional: STM32CubeIDE workspace
+# ------------------------------------------------------------
+
+# Se o workspace estiver dentro do repositório,
+# NÃO versionar o workspace inteiro.
+# Prefira manter o workspace fora da pasta do projeto.
+workspace/
